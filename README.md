@@ -1,15 +1,22 @@
-# devops-journal
+# DevOps Learning Journal
 
-My beginner DevOps learning notes and practical labs.
+My beginner DevOps learning notes, practical labs, assignments, and evidence.
 
-## SDLC Lab — Simple Web App
-- [Editable draw.io SDLC diagram](docs/sdlc-simple-web-app.drawio)
-- [Weeks 1–2 learning Kanban plan](WEEKS-1-2-KANBAN.md)
-- [GitHub Issues (10 learning tickets)](https://github.com/piyushXog/devops-journal/issues)
+## Start here
 
-Open the diagram in https://app.diagrams.net/ to view or edit it.
+- [Progress tracker](PROGRESS.md)
+- [Reading notes](01-reading/README.md)
+- [Practical labs](02-practical-labs/README.md)
+- [Screenshots and evidence](03-screenshots/README.md)
+- [Assignments checklist](04-assignments/README.md)
+- [Weeks 1–2 Kanban plan](WEEKS-1-2-KANBAN.md)
 
-## Kanban board
-Create a GitHub Project board for this repository with these columns:
-**Backlog → Todo → In Progress → Done**.
-Add the 10 issues from the Issues tab as cards. The Kanban plan file lists the suggested week for each ticket.
+## GitHub task board
+
+[Open the repository issues](https://github.com/piyushXog/devops-journal/issues).
+
+## How I record work
+
+For each practical, I save the objective, commands, explanation, actual result, and screenshot. I only mark a task complete after doing it and recording evidence.
+
+This journal is a learning record. Some tasks are marked done on the existing issue board; written notes or screenshots may still need to be added.
